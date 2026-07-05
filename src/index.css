@@ -1,0 +1,219 @@
+*{
+  margin:0px;
+  padding:0px;
+}
+
+.nav{
+  display: flex;
+  padding:20px;
+  justify-content: space-between;
+}
+.nav>div{
+  display: flex;
+  gap:10px;
+ 
+  align-items: center;
+}
+.nav p{
+  color: #7C8CFF;
+  
+}
+.navicon{
+  font-size: 40px;
+  background-color: #7C8CFF;
+  padding:10px;
+  
+  border-radius: 50%;
+  color: white;
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:10px;
+  margin: 20px;
+}
+.content h1{
+  color: #7C8CFF;
+}
+.content>div{
+  display: flex;
+  align-items: center;
+  gap:10px;
+}
+.box{
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: black;
+}
+.toggle{
+  display: flex;
+  gap:10px;
+  padding:10px;
+  background-color: #7C8CFF;
+  border-radius: 60px;
+  
+}
+.toggle>div{
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  
+ 
+}
+.dark{
+  padding:10px;
+}
+.light{
+  padding: 10px;
+  background-color: white;
+  border-radius: 20px;
+  color:#7C8CFF;
+}
+.content2{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  box-shadow: 1px 1px 10px 1px rgb(168, 166, 166);
+  gap:10px;
+  border-radius: 20px;
+  padding:20px;
+}
+.clock{
+  font-size: 60px;
+  font-weight: 30px;
+  color: #7C8CFF;
+
+}
+.content2>div{
+  display: flex;
+  gap:10px;
+
+}
+.t{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+}
+
+.content2>div>div{
+  display: flex;
+  gap:5px;
+  color: white;
+  padding:7px;
+  border-radius: 5px;
+  width: 70px;
+  justify-content: center;
+  align-items: center;
+}
+.firstbutton{
+  background-color: green;
+}
+.secondbutton{
+  background-color: red;
+}
+.thirdbutton{
+  background-color: grey;
+}
+.parentContent{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content3{
+ 
+  margin:20px;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+.session{
+  font-size: 25px;
+  display: flex;
+  align-items: center;
+  gap:5px;
+  
+}
+.table{
+ border: 1px;
+  width: 100%;
+}
+
+.dark-theme{
+  background-color: black;
+ color: white;
+ height: 100vh;
+ .dark{
+  background-color:#7C8CFF;
+  border-radius: 20px;
+  
+ }
+ .light{
+  background-color:black;
+  color: white;
+ }
+ .toggle{
+  background-color: black;
+  box-shadow: 1px 1px 5px 1px;
+ }
+ .box{
+  background-color: white;
+ }
+}
+@media screen and (max-width:600px){
+  .nav{
+    align-items: start;
+   padding:10px;
+  }
+  .navicon{
+    font-size: 20px;
+  }
+  .nav h2{
+    font-size: 15px;
+    
+  }
+  .toggle{
+    padding:2px;
+    gap:1px;
+  }
+  .nav p{
+    font-size: 12px;
+  }
+  .toggle>div{
+    font-size: 15px;
+    padding:3px;
+   
+  }
+
+  .content2{
+    width: 90%;
+  }
+  .clock{
+    font-size: 40px;
+  }
+  .content2>div>div{
+    font-size: 15px;
+    padding:5px;
+  }
+  .navone{
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    
+  }
+  .content2{
+   
+    padding:10px;
+  }
+  .session{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+  }
+}
